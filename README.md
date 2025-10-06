@@ -1,2 +1,2 @@
 # cypress-automation-framework
-This contains all the cypress automation training of Jun
+This contains all the cypress automation training of Juns
